@@ -8,8 +8,9 @@
 
 import groovy.xml.XmlSlurper
 
+// the identifier that GitHub Pages gives to a header
 def anchor(String title) {
-  return title.toLowerCase().replaceAll(" ", "-").replaceAll("\\.", "")
+  return title.toLowerCase().replaceAll("[^\\w\\- ]", "").replaceAll(" ", "-")
 }
 
 def chapterCounter = 0
