@@ -2,9 +2,19 @@ PREFIX dbpedia2: <http://dbpedia.org/property/>
 
 SELECT ?s ?article ?item ?itemLabel WITH {
   SELECT DISTINCT ?s ?article WHERE {
-    SERVICE <https://dbpedia.org/sparql> {
-      ?s dbpedia2:wikiPageUsesTemplate <http://dbpedia.org/resource/Template:Chembox>.
-      ?article_db foaf:primaryTopic ?s.
+    # DBpedia returns at most 10000 results, so ask for the pages before and from the letter M separately
+    {
+      SERVICE <https://dbpedia.org/sparql> {
+        ?s dbpedia2:wikiPageUsesTemplate <http://dbpedia.org/resource/Template:Chembox>.
+        ?article_db foaf:primaryTopic ?s.
+        FILTER (STR(?article_db) < "http://en.wikipedia.org/wiki/M")
+      }
+    } UNION {
+      SERVICE <https://dbpedia.org/sparql> {
+        ?s dbpedia2:wikiPageUsesTemplate <http://dbpedia.org/resource/Template:Chembox>.
+        ?article_db foaf:primaryTopic ?s.
+        FILTER (STR(?article_db) >= "http://en.wikipedia.org/wiki/M")
+      }
     }
     BIND (IRI(REPLACE(STR(?article_db), "http://", "https://", "i")) AS ?article)
   }
@@ -12,14 +22,14 @@ SELECT ?s ?article ?item ?itemLabel WITH {
   SELECT DISTINCT ?s ?article ?item WHERE {
     INCLUDE %DBPEDIA
     ?article schema:about ?item .
-    MINUS { ?item wdt:P233 [] }
-    MINUS { ?item wdt:P2017 [] }
-    MINUS { ?item wdt:P10718 [] }
   }
-} AS %CHEMICALS WHERE {
-  INCLUDE %CHEMICALS
-  VALUES ?chemicals { wd:Q113145171 wd:Q59199015 }
-  ?item wdt:P31 ?chemicals.
+} AS %ITEMS WHERE {
+  INCLUDE %ITEMS
+  FILTER EXISTS {
+    VALUES ?chemicals { wd:Q113145171 wd:Q59199015 }
+    ?item wdt:P31 ?chemicals.
+  }
+  FILTER NOT EXISTS { ?item wdt:P233|wdt:P2017|wdt:P10718 [] }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
 }
 ORDER BY ASC(?item)

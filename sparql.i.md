@@ -6,8 +6,8 @@ Wikipedia has a separate chemistry community, and while some Wikidata chemistry 
 <topic>Wikipedia</topic>, it also happens regularly that Wikipedia has a <topic>SMILES</topic> for a chemical compound, where Wikidata
 does not. DBpedia helps here [<cite>Q27910422</cite>].
 
-The following SPARQL query finds ten thousand (the default limit in <topic>DBpedia</topic>) Wikipedia pages with 
-a `ChemBox` and checks for those if Wikidata has a SMILES:
+The following SPARQL query finds the Wikipedia pages with a `ChemBox` and checks for those if Wikidata has a SMILES.
+Because <topic>DBpedia</topic> returns at most ten thousand results, the pages are requested in two parts:
 
 <sparql>missingSMILES</sparql>
 
