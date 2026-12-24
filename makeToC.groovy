@@ -8,6 +8,10 @@
 
 import groovy.xml.XmlSlurper
 
+def anchor(String title) {
+  return title.toLowerCase().replaceAll(" ", "-").replaceAll("\\.", "")
+}
+
 def chapterCounter = 0
 
 chapters = "order.txt"
@@ -25,12 +29,12 @@ new File(chapters).eachLine { chapter ->
       subsectionCounter = 0
       sectionTitle = line.substring(3).trim()
       sectionCounter++
-      sectionHref = sectionTitle.toLowerCase().replaceAll(" ", "-").replaceAll("\\.", "")
+      sectionHref = anchor(sectionTitle)
       println "${chapterCounter}.${sectionCounter}. [${sectionTitle}](${chapter}.i.md#${sectionHref}) <br />"
     } else if (line.startsWith("### ")) {
       subsectionCounter++
       sectionTitle = line.substring(4).trim()
-      sectionHref = sectionTitle.toLowerCase().replaceAll(" ", "-").replaceAll("\\.", "")
+      sectionHref = anchor(sectionTitle)
       println "${chapterCounter}.${sectionCounter}.${subsectionCounter}. [${sectionTitle}](${chapter}.i.md#${sectionHref}) <br />"
     } else if (line.startsWith("<section")) {
       def instruction = new XmlSlurper().parseText(line)
@@ -38,16 +42,15 @@ new File(chapters).eachLine { chapter ->
         subsectionCounter = 0
         sectionTitle = instruction.text()
         sectionCounter++
-        sectionHref = sectionTitle.toLowerCase().replaceAll(" ", "-").replaceAll("\\.", "")
+        sectionHref = anchor(sectionTitle)
         println "${chapterCounter}.${sectionCounter}. [${sectionTitle}](${chapter}.i.md#${sectionHref}) <br />"
       } else if (instruction.@level == "###") {
         subsectionCounter++
         sectionTitle = instruction.text()
-        sectionHref = sectionTitle.toLowerCase().replaceAll(" ", "-").replaceAll("\\.", "")
+        sectionHref = anchor(sectionTitle)
         println "${chapterCounter}.${sectionCounter}.${subsectionCounter}. [${sectionTitle}](${chapter}.i.md#${sectionHref}) <br />"
       } else if (instruction.@level == "#") {
         sectionTitle = instruction.text()
-        sectionHref = sectionTitle.toLowerCase().replaceAll(" ", "-").replaceAll("\\.", "")
         println "${chapterCounter}. [${sectionTitle}](${chapter}.i.md) <br />"
       }
     }
