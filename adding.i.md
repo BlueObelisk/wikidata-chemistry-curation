@@ -20,7 +20,7 @@ Jean-Claude Bradley Open Melting Point Dataset [<cite>Q69644056</cite>] using an
 
 ## Boiling points
 
-Earlier this year, another set of <topic>bioling points</topic> have been added, sourced from a 2004 article [<cite>Q51983889</cite>].
+Earlier this year, another set of <topic>boiling points</topic> have been added, sourced from a 2004 article [<cite>Q51983889</cite>].
 Yet another Groovy script, [BoilingPoints/createQuickStatements.groovy](https://github.com/egonw/ons-wikidata/blob/main/BoilingPoints/createQuickStatements.groovy), uses
 [this gist](https://gist.github.com/dehaenw/9b43e42e17a388a4f66670d5f89e3378) as input to create QuickStatements.
 
