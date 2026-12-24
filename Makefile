@@ -41,3 +41,5 @@ index.md: index.i.md toc.txt createMarkdown.groovy
 	@echo "Creating $@"
 	@groovy createMarkdown.groovy $< > $@
 
+test:
+	@groovy test.groovy
