@@ -1,5 +1,10 @@
-SELECT ?fg ?fgLabel WHERE {
+SELECT DISTINCT ?fg ?fgLabel WHERE {
   ?fg wdt:P31 wd:Q141501897 .
   MINUS { ?fg wdt:P10718 [] }
+  # skip the building blocks of biopolymers: residues, modified residues, and glycosyl groups
+  MINUS {
+    VALUES ?buildingBlock { wd:Q96631662 wd:Q66735349 wd:Q2855177 }
+    ?fg wdt:P279* ?buildingBlock .
+  }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
 }

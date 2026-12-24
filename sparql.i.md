@@ -28,8 +28,9 @@ This returns values like this:
 
 ## Functional groups without CXSMILES
 
-We can do the same thing for <topic>functional groups</topic>. Wikidata models these, together with other
-fragments like alkyl groups and amino acid residues, as *type of chemical group* (Q141501897):
+We can do the same thing for <topic>functional groups</topic>. Wikidata models groups with a defined structure as
+*type of chemical group* (Q141501897). This includes alkyl and other substituent groups. The query leaves out
+residues, protein modifications, and glycosyl groups, which are building blocks of biopolymers:
 
 <sparql>functionalGroupsWithoutCXSMILES</sparql>
 
