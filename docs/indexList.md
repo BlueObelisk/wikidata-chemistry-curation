@@ -1,7 +1,7 @@
 # Index
 
 
-bioling points [adding](adding.md#tp2)<br />
+boiling points [adding](adding.md#tp2)<br />
 CAS Common Chemistry [databases](databases.md#tp5)<br />
 ChEMBL ID [constraints](constraints.md#tp4)<br />
 chemical element [models](models.md#tp2)<br />

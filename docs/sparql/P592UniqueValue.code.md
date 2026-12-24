@@ -133,7 +133,7 @@ ORDER BY DESC(?ct)
 ## Code examples
 ### curl
 ```shell
-curl -o P592UniqueValue.rq https://raw.githubusercontent.com/egonw/SARS-CoV-2-Queries/master/sparql/P592UniqueValue.rq
+curl -o P592UniqueValue.rq https://raw.githubusercontent.com/BlueObelisk/wikidata-chemistry-curation/main/sparql/P592UniqueValue.rq
 curl -H "Accept: text/tab-separated-values" -G https://query.wikidata.org/bigdata/namespace/wdq/sparql --data-urlencode query@P592UniqueValue.rq
 ```
 This SPARQL query is available under CCZero.

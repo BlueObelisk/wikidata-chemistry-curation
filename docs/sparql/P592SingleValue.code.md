@@ -34,6 +34,7 @@ ORDER BY DESC(?count)
 ### Output
 <table>
   <tr>
+    <td><b>itemLabel</b></td>
     <td><b>itemLabelURL</b></td>
     <td><b>count</b></td>
     <td><b>sample1</b></td>
@@ -41,6 +42,7 @@ ORDER BY DESC(?count)
     <td><b>exception</b></td>
   </tr>
   <tr>
+    <td>fosinopril</td>
     <td>http://www.wikidata.org/entity/Q425293</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3039598/</td>
@@ -48,6 +50,7 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
+    <td>vapreotide</td>
     <td>http://www.wikidata.org/entity/Q4008670</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2103975/</td>
@@ -55,41 +58,7 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q417219</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2079587/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3182301/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q417227</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1286/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL150361/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q420532</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3039593/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL553025/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q7784695</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL10247/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL298827/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q422301</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201488/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3039582/</td>
-    <td>false</td>
-  </tr>
-  <tr>
+    <td>zacopride</td>
     <td>http://www.wikidata.org/entity/Q75830</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL18041/</td>
@@ -97,13 +66,47 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q7699849</td>
+    <td>stanozolol</td>
+    <td>http://www.wikidata.org/entity/Q417219</td>
     <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1097558/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1908355/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2079587/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3182301/</td>
     <td>false</td>
   </tr>
   <tr>
+    <td>secretin</td>
+    <td>http://www.wikidata.org/entity/Q422301</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201488/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3039582/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>vinorelbine</td>
+    <td>http://www.wikidata.org/entity/Q420532</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3039593/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL553025/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>thiorphan</td>
+    <td>http://www.wikidata.org/entity/Q7784695</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL10247/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL298827/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>(S)-etiracetam</td>
+    <td>http://www.wikidata.org/entity/Q417227</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1286/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL150361/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>compound 3a [PMID: 15615534]</td>
     <td>http://www.wikidata.org/entity/Q27076606</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1627233/</td>
@@ -111,34 +114,15 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q418611</td>
+    <td>tenidap</td>
+    <td>http://www.wikidata.org/entity/Q7699849</td>
     <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1292/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1369407/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1097558/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1908355/</td>
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q27164669</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3192290/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL458603/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q5266620</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL39263/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL9506/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q285687</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL55242/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL553426/</td>
-    <td>false</td>
-  </tr>
-  <tr>
+    <td>p38 MAP kinase inhibitor</td>
     <td>http://www.wikidata.org/entity/Q27088229</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL408678/</td>
@@ -146,13 +130,15 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q27088252</td>
+    <td>clofazimine</td>
+    <td>http://www.wikidata.org/entity/Q418611</td>
     <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3259533/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3265370/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1292/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1369407/</td>
     <td>false</td>
   </tr>
   <tr>
+    <td>saralasin</td>
     <td>http://www.wikidata.org/entity/Q410298</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL356431/</td>
@@ -160,6 +146,39 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
+    <td>DL-α-aminobutyric acid</td>
+    <td>http://www.wikidata.org/entity/Q285687</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL55242/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL553426/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>PC-25</td>
+    <td>http://www.wikidata.org/entity/Q27088252</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3259533/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3265370/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>1-[6-(4-chlorophenyl)-5-imidazo[2,1-b]thiazolyl]-N-[(3,4-dichlorophenyl)methoxy]methanimine</td>
+    <td>http://www.wikidata.org/entity/Q27164669</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3192290/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL458603/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>devazepide</td>
+    <td>http://www.wikidata.org/entity/Q5266620</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL39263/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL9506/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>maraviroc</td>
     <td>http://www.wikidata.org/entity/Q421369</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201187/</td>
@@ -167,6 +186,7 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
+    <td>pemetrexed</td>
     <td>http://www.wikidata.org/entity/Q415220</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201258/</td>
@@ -174,6 +194,7 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
+    <td>compound 4 [PMID: 12408711]</td>
     <td>http://www.wikidata.org/entity/Q27076690</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL147763/</td>
@@ -181,27 +202,7 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q15634083</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL285913/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL588593/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q425027</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1481/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL149223/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q14200353</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1778156/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2110756/</td>
-    <td>false</td>
-  </tr>
-  <tr>
+    <td>(3aS)-palonosetron</td>
     <td>http://www.wikidata.org/entity/Q419841</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1189679/</td>
@@ -209,20 +210,23 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q27077200</td>
+    <td>mitemcinal</td>
+    <td>http://www.wikidata.org/entity/Q14200353</td>
     <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL298517/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL298826/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1778156/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2110756/</td>
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q5259281</td>
+    <td>trequinsin</td>
+    <td>http://www.wikidata.org/entity/Q15634083</td>
     <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1569195/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL493682/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL285913/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL588593/</td>
     <td>false</td>
   </tr>
   <tr>
+    <td>amdinocillin pivoxil</td>
     <td>http://www.wikidata.org/entity/Q418086</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1616433/</td>
@@ -230,20 +234,15 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q4631298</td>
+    <td>denopamine</td>
+    <td>http://www.wikidata.org/entity/Q5259281</td>
     <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3218924/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL422904/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1569195/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL493682/</td>
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q27076721</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL565305/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL567470/</td>
-    <td>false</td>
-  </tr>
-  <tr>
+    <td>cisapride</td>
     <td>http://www.wikidata.org/entity/Q425295</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1729/</td>
@@ -251,6 +250,31 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
+    <td>22R-Hydroxycholesterol</td>
+    <td>http://www.wikidata.org/entity/Q4631298</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3218924/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL422904/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>compound 53 [PMID: 19631533]</td>
+    <td>http://www.wikidata.org/entity/Q27076721</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL565305/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL567470/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>(−)-epibatidine</td>
+    <td>http://www.wikidata.org/entity/Q27077200</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL298517/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL298826/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>etelcalcetide</td>
     <td>http://www.wikidata.org/entity/Q21098973</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2364640/</td>
@@ -258,55 +282,7 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q906271</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201534/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201684/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q422538</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL78/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL95606/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q4132745</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1197091/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1199540/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q426921</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL269671/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL77/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q7558263</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1232510/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1240704/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q15409437</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL197027/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL268697/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q190016</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1909300/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL526514/</td>
-    <td>false</td>
-  </tr>
-  <tr>
+    <td>tropisetron</td>
     <td>http://www.wikidata.org/entity/Q29428</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL496980/</td>
@@ -314,6 +290,7 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
+    <td>uridine 5'-triphosphoric acid</td>
     <td>http://www.wikidata.org/entity/Q32904692</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL336296/</td>
@@ -321,6 +298,7 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
+    <td>endothelin 1</td>
     <td>http://www.wikidata.org/entity/Q390566</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3775234/</td>
@@ -328,17 +306,74 @@ ORDER BY DESC(?count)
     <td>false</td>
   </tr>
   <tr>
+    <td>halofuginone</td>
+    <td>http://www.wikidata.org/entity/Q4132745</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1197091/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1199540/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>Solithromycin</td>
+    <td>http://www.wikidata.org/entity/Q7558263</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1232510/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1240704/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>danaparoid</td>
+    <td>http://www.wikidata.org/entity/Q906271</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201534/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201684/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>cytidine</td>
+    <td>http://www.wikidata.org/entity/Q422538</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL78/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL95606/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>artemisinin</td>
+    <td>http://www.wikidata.org/entity/Q426921</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL269671/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL77/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>allopregnanolone</td>
     <td>http://www.wikidata.org/entity/Q2482223</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL207538/</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL38856/</td>
     <td>false</td>
   </tr>
+  <tr>
+    <td>hemicholinium-3 dibromide</td>
+    <td>http://www.wikidata.org/entity/Q15409437</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL197027/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL268697/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>heparin</td>
+    <td>http://www.wikidata.org/entity/Q190016</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1909300/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL526514/</td>
+    <td>false</td>
+  </tr>
 </table>
 ## Code examples
 ### curl
 ```shell
-curl -o P592SingleValue.rq https://raw.githubusercontent.com/egonw/SARS-CoV-2-Queries/master/sparql/P592SingleValue.rq
+curl -o P592SingleValue.rq https://raw.githubusercontent.com/BlueObelisk/wikidata-chemistry-curation/main/sparql/P592SingleValue.rq
 curl -H "Accept: text/tab-separated-values" -G https://query.wikidata.org/bigdata/namespace/wdq/sparql --data-urlencode query@P592SingleValue.rq
 ```
 This SPARQL query is available under CCZero.

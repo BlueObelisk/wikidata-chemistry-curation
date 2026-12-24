@@ -17,9 +17,6 @@ SELECT ?cmp ?cmpLabel WHERE {
     <td><b>cmp</b></td>
   </tr>
   <tr>
-    <td><a href="https://scholia.toolforge.org/Q145126">polyisoprene</a> (<a href="http://www.wikidata.org/entity/Q145126">edit</a>)</td>
-  </tr>
-  <tr>
     <td><a href="https://scholia.toolforge.org/Q146415">Styrene-acrylonitrile resin</a> (<a href="http://www.wikidata.org/entity/Q146415">edit</a>)</td>
   </tr>
   <tr>
@@ -44,9 +41,6 @@ SELECT ?cmp ?cmpLabel WHERE {
     <td><a href="https://scholia.toolforge.org/Q637756">Synthetic ice</a> (<a href="http://www.wikidata.org/entity/Q637756">edit</a>)</td>
   </tr>
   <tr>
-    <td><a href="https://scholia.toolforge.org/Q781350">lipoteichoic acid</a> (<a href="http://www.wikidata.org/entity/Q781350">edit</a>)</td>
-  </tr>
-  <tr>
     <td><a href="https://scholia.toolforge.org/Q900292">Hypalon</a> (<a href="http://www.wikidata.org/entity/Q900292">edit</a>)</td>
   </tr>
   <tr>
@@ -69,6 +63,9 @@ SELECT ?cmp ?cmpLabel WHERE {
   </tr>
   <tr>
     <td><a href="https://scholia.toolforge.org/Q3888260">Q3888260</a> (<a href="http://www.wikidata.org/entity/Q3888260">edit</a>)</td>
+  </tr>
+  <tr>
+    <td><a href="https://scholia.toolforge.org/Q3907339">carbomer</a> (<a href="http://www.wikidata.org/entity/Q3907339">edit</a>)</td>
   </tr>
   <tr>
     <td><a href="https://scholia.toolforge.org/Q4369965">poly-cotton</a> (<a href="http://www.wikidata.org/entity/Q4369965">edit</a>)</td>
@@ -98,7 +95,7 @@ SELECT ?cmp ?cmpLabel WHERE {
     <td><a href="https://scholia.toolforge.org/Q7226142">polyaniline nanofibers</a> (<a href="http://www.wikidata.org/entity/Q7226142">edit</a>)</td>
   </tr>
   <tr>
-    <td><a href="https://scholia.toolforge.org/Q7226747">Polyphenyl ether</a> (<a href="http://www.wikidata.org/entity/Q7226747">edit</a>)</td>
+    <td><a href="https://scholia.toolforge.org/Q7226747">polyphenyl ether</a> (<a href="http://www.wikidata.org/entity/Q7226747">edit</a>)</td>
   </tr>
   <tr>
     <td><a href="https://scholia.toolforge.org/Q7695787">Telechelic polymer</a> (<a href="http://www.wikidata.org/entity/Q7695787">edit</a>)</td>
@@ -137,9 +134,6 @@ SELECT ?cmp ?cmpLabel WHERE {
     <td><a href="https://scholia.toolforge.org/Q21012207">sodium carboxy methyl cellulose</a> (<a href="http://www.wikidata.org/entity/Q21012207">edit</a>)</td>
   </tr>
   <tr>
-    <td><a href="https://scholia.toolforge.org/Q21099595">Nylon 46</a> (<a href="http://www.wikidata.org/entity/Q21099595">edit</a>)</td>
-  </tr>
-  <tr>
     <td><a href="https://scholia.toolforge.org/Q22668726">lipegfilgrastim</a> (<a href="http://www.wikidata.org/entity/Q22668726">edit</a>)</td>
   </tr>
   <tr>
@@ -167,10 +161,10 @@ SELECT ?cmp ?cmpLabel WHERE {
     <td><a href="https://scholia.toolforge.org/Q72461886">Polyethylene glycol, chloromethyloxirane polymer</a> (<a href="http://www.wikidata.org/entity/Q72461886">edit</a>)</td>
   </tr>
   <tr>
-    <td><a href="https://scholia.toolforge.org/Q72515319">carbomer</a> (<a href="http://www.wikidata.org/entity/Q72515319">edit</a>)</td>
+    <td><a href="https://scholia.toolforge.org/Q74447161">polyethylene furandicarboxylate</a> (<a href="http://www.wikidata.org/entity/Q74447161">edit</a>)</td>
   </tr>
   <tr>
-    <td><a href="https://scholia.toolforge.org/Q74447161">polyethylene furandicarboxylate</a> (<a href="http://www.wikidata.org/entity/Q74447161">edit</a>)</td>
+    <td><a href="https://scholia.toolforge.org/Q85793882">Polymers of intrinsic microporosity</a> (<a href="http://www.wikidata.org/entity/Q85793882">edit</a>)</td>
   </tr>
   <tr>
     <td><a href="https://scholia.toolforge.org/Q96400534">Pyrrole–imidazole polyamides</a> (<a href="http://www.wikidata.org/entity/Q96400534">edit</a>)</td>
@@ -190,11 +184,14 @@ SELECT ?cmp ?cmpLabel WHERE {
   <tr>
     <td><a href="https://scholia.toolforge.org/Q117800634">Water-Soluble Synthetic Polymers</a> (<a href="http://www.wikidata.org/entity/Q117800634">edit</a>)</td>
   </tr>
+  <tr>
+    <td><a href="https://scholia.toolforge.org/Q140403649">Isotactic polypropylene</a> (<a href="http://www.wikidata.org/entity/Q140403649">edit</a>)</td>
+  </tr>
 </table>
 ## Code examples
 ### curl
 ```shell
-curl -o polymersWithoutCXSMILES.rq https://raw.githubusercontent.com/egonw/SARS-CoV-2-Queries/master/sparql/polymersWithoutCXSMILES.rq
+curl -o polymersWithoutCXSMILES.rq https://raw.githubusercontent.com/BlueObelisk/wikidata-chemistry-curation/main/sparql/polymersWithoutCXSMILES.rq
 curl -H "Accept: text/tab-separated-values" -G https://query.wikidata.org/bigdata/namespace/wdq/sparql --data-urlencode query@polymersWithoutCXSMILES.rq
 ```
 This SPARQL query is available under CCZero.

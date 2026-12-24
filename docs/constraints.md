@@ -16,9 +16,9 @@ chemistry in Wikidata.
 
 For up-to-date information about properties used for chemicals: <https://www.wikidata.org/wiki/Wikidata:WikiProject_Chemistry/Properties#Up-to-date_list_of_properties_about_chemical>
 
-## Single value
+## Distinct values
 
-Many external identifiers are expected to only be found on a single Wikidata items. This is particularly
+Many external identifiers are expected to only be found on a single Wikidata item. This is particularly
 the case when the external database uses the InChIKey has uniqueness criterion, like Wikidata.
 
 All Wikidata properties have discussion pages that list constraint violations, and most of these
@@ -111,12 +111,24 @@ list to regularly check:
     <td>Q27284343, Q76005793</td>
     <td>cetocycline, cetocycline tautomer</td>
   </tr>
+  <tr>
+    <td>CHEMBL1685065</td>
+    <td>2</td>
+    <td>Q27157614, Q82124319</td>
+    <td>1,2-dihexadecanoyl-sn-glycero-3-phospho-(1D-myo-inositol-3,4,5-trisphosphate)</td>
+  </tr>
+  <tr>
+    <td>CHEMBL1591</td>
+    <td>2</td>
+    <td>Q2736402, Q76728423</td>
+    <td>demeclocycline, (4S,4aS,5aS,6S,12aR)-7-chloro-4-(dimethylamino)-1,6,10,11,12a-pentahydroxy-3,12-dioxo-4a,5,5a,6-tetrahydro-4H-tetracene-2-carboxamide</td>
+  </tr>
   <tr><td colspan="2"><a href="sparql/P592UniqueValue.code.html">sparql/P592UniqueValue.rq</a></td></tr>
 </table>
 
-## Uniqe value
+## Single value
 
-Smilarly, we can use SPARQL to find Wikidata items with more than one ChEMBL identifier:
+Similarly, we can use SPARQL to find Wikidata items with more than one ChEMBL identifier:
 
 **SPARQL** [sparql/P592SingleValue.rq](sparql/P592SingleValue.code.html) ([run](https://query.wikidata.org/embed.html#SELECT%20DISTINCT%20%3FitemLabel%20%3FitemLabelURL%20%3Fcount%20%3Fsample1%20%3Fsample2%20%3Fexception%0AWITH%20%7B%0A%09SELECT%20%3Fformatter%20WHERE%20%7B%0A%09%09OPTIONAL%20%7B%20wd%3AP592%20wdt%3AP1630%20%3Fformatter%20%7D%0A%09%7D%20LIMIT%201%0A%7D%20AS%20%25formatter%0AWHERE%0A%7B%0A%09%7B%0A%09%09SELECT%20%3Fitem%20%28COUNT%28%3Fvalue%29%20AS%20%3Fcount%29%20%28MIN%28%3Fvalue%29%20AS%20%3Fsample1%29%20%28MAX%28%3Fvalue%29%20AS%20%3Fsample2%29%20%7B%0A%09%09%09%3Fitem%20p%3AP592%20%5B%20ps%3AP592%20%3Fval%3B%20wikibase%3Arank%20%3Frank%20%5D%20.%0A%09%09%09FILTER%28%20%3Frank%20%21%3D%20wikibase%3ADeprecatedRank%20%29%20.%0A%09%09%09INCLUDE%20%25formatter%20.%0A%09%09%09BIND%28%20IF%28%20BOUND%28%20%3Fformatter%20%29%2C%20URI%28%20REPLACE%28%20%3Fformatter%2C%20%27%5C%5C%241%27%2C%20%3Fval%20%29%20%29%2C%20%3Fval%20%29%20AS%20%3Fvalue%20%29%20.%0A%09%09%7D%20GROUP%20BY%20%3Fitem%20HAVING%20%28%20%3Fcount%20%3E%201%20%29%20LIMIT%20100%0A%09%7D%20.%0A%09OPTIONAL%20%7B%0A%09%09wd%3AP592%20p%3AP2302%20%5B%20ps%3AP2302%20wd%3AQ19474404%3B%20pq%3AP2303%20%3Fexc%20%5D%20.%0A%09%09FILTER%28%20%3Fexc%20%3D%20%3Fitem%20%29%20.%0A%09%7D%20.%0A%09BIND%28%20BOUND%28%20%3Fexc%20%29%20AS%20%3Fexception%20%29%20.%0A%20%20%20%20BIND%20%28%3Fitem%20AS%20%3FitemLabelURL%29%0A%09SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%2Cmul%22%20%7D%20.%0A%7D%0AORDER%20BY%20DESC%28%3Fcount%29%0A), [edit](https://query.wikidata.org/#SELECT%20DISTINCT%20%3FitemLabel%20%3FitemLabelURL%20%3Fcount%20%3Fsample1%20%3Fsample2%20%3Fexception%0AWITH%20%7B%0A%09SELECT%20%3Fformatter%20WHERE%20%7B%0A%09%09OPTIONAL%20%7B%20wd%3AP592%20wdt%3AP1630%20%3Fformatter%20%7D%0A%09%7D%20LIMIT%201%0A%7D%20AS%20%25formatter%0AWHERE%0A%7B%0A%09%7B%0A%09%09SELECT%20%3Fitem%20%28COUNT%28%3Fvalue%29%20AS%20%3Fcount%29%20%28MIN%28%3Fvalue%29%20AS%20%3Fsample1%29%20%28MAX%28%3Fvalue%29%20AS%20%3Fsample2%29%20%7B%0A%09%09%09%3Fitem%20p%3AP592%20%5B%20ps%3AP592%20%3Fval%3B%20wikibase%3Arank%20%3Frank%20%5D%20.%0A%09%09%09FILTER%28%20%3Frank%20%21%3D%20wikibase%3ADeprecatedRank%20%29%20.%0A%09%09%09INCLUDE%20%25formatter%20.%0A%09%09%09BIND%28%20IF%28%20BOUND%28%20%3Fformatter%20%29%2C%20URI%28%20REPLACE%28%20%3Fformatter%2C%20%27%5C%5C%241%27%2C%20%3Fval%20%29%20%29%2C%20%3Fval%20%29%20AS%20%3Fvalue%20%29%20.%0A%09%09%7D%20GROUP%20BY%20%3Fitem%20HAVING%20%28%20%3Fcount%20%3E%201%20%29%20LIMIT%20100%0A%09%7D%20.%0A%09OPTIONAL%20%7B%0A%09%09wd%3AP592%20p%3AP2302%20%5B%20ps%3AP2302%20wd%3AQ19474404%3B%20pq%3AP2303%20%3Fexc%20%5D%20.%0A%09%09FILTER%28%20%3Fexc%20%3D%20%3Fitem%20%29%20.%0A%09%7D%20.%0A%09BIND%28%20BOUND%28%20%3Fexc%20%29%20AS%20%3Fexception%20%29%20.%0A%20%20%20%20BIND%20%28%3Fitem%20AS%20%3FitemLabelURL%29%0A%09SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%2Cmul%22%20%7D%20.%0A%7D%0AORDER%20BY%20DESC%28%3Fcount%29%0A))
 
@@ -152,6 +164,7 @@ This gives this list of Wikidata items with more than one ChEMBL ID:
 
 <table>
   <tr>
+    <td><b>itemLabel</b></td>
     <td><b>itemLabelURL</b></td>
     <td><b>count</b></td>
     <td><b>sample1</b></td>
@@ -159,6 +172,7 @@ This gives this list of Wikidata items with more than one ChEMBL ID:
     <td><b>exception</b></td>
   </tr>
   <tr>
+    <td>fosinopril</td>
     <td>http://www.wikidata.org/entity/Q425293</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3039598/</td>
@@ -166,6 +180,7 @@ This gives this list of Wikidata items with more than one ChEMBL ID:
     <td>false</td>
   </tr>
   <tr>
+    <td>vapreotide</td>
     <td>http://www.wikidata.org/entity/Q4008670</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2103975/</td>
@@ -173,6 +188,15 @@ This gives this list of Wikidata items with more than one ChEMBL ID:
     <td>false</td>
   </tr>
   <tr>
+    <td>zacopride</td>
+    <td>http://www.wikidata.org/entity/Q75830</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL18041/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL28992/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>stanozolol</td>
     <td>http://www.wikidata.org/entity/Q417219</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2079587/</td>
@@ -180,27 +204,7 @@ This gives this list of Wikidata items with more than one ChEMBL ID:
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q417227</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1286/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL150361/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q420532</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3039593/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL553025/</td>
-    <td>false</td>
-  </tr>
-  <tr>
-    <td>http://www.wikidata.org/entity/Q7784695</td>
-    <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL10247/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL298827/</td>
-    <td>false</td>
-  </tr>
-  <tr>
+    <td>secretin</td>
     <td>http://www.wikidata.org/entity/Q422301</td>
     <td>2</td>
     <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201488/</td>
@@ -208,10 +212,43 @@ This gives this list of Wikidata items with more than one ChEMBL ID:
     <td>false</td>
   </tr>
   <tr>
-    <td>http://www.wikidata.org/entity/Q75830</td>
+    <td>vinorelbine</td>
+    <td>http://www.wikidata.org/entity/Q420532</td>
     <td>2</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL18041/</td>
-    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL28992/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3039593/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL553025/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>thiorphan</td>
+    <td>http://www.wikidata.org/entity/Q7784695</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL10247/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL298827/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>(S)-etiracetam</td>
+    <td>http://www.wikidata.org/entity/Q417227</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1286/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL150361/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>compound 3a [PMID: 15615534]</td>
+    <td>http://www.wikidata.org/entity/Q27076606</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1627233/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL389014/</td>
+    <td>false</td>
+  </tr>
+  <tr>
+    <td>tenidap</td>
+    <td>http://www.wikidata.org/entity/Q7699849</td>
+    <td>2</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1097558/</td>
+    <td>https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1908355/</td>
     <td>false</td>
   </tr>
   <tr><td colspan="2"><a href="sparql/P592SingleValue.code.html">sparql/P592SingleValue.rq</a></td></tr>
