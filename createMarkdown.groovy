@@ -58,20 +58,20 @@ lines.each { String line ->
   } else if (line.startsWith("<out")) {
     def instruction = new XmlSlurper().parseText(line)
     def srcLines = new File("sparql/${instruction.text()}.out").readLines()
-    def recordsProcessed = 0
+    def recordsProcessed = -1 // the first row is the header
     def recordsToOutput = 10000 // okay, so if the output has more, it will truncate them nevertheless #TODO
     if (!instruction.@limit.isEmpty())
       recordsToOutput = Integer.parseInt(instruction.@limit.text())
     srcLines.each { String srcLine ->
       if (srcLine.contains("<tr")) {
-        if (recordsProcessed == recordsToOutput) {
+        recordsProcessed += 1
+        if (recordsProcessed == recordsToOutput + 1) {
           def message = "<a href=\"sparql/${instruction.text()}.code.html\">sparql/${instruction.text()}.rq</a>"
           println "  <tr><td colspan=\"2\">${message}</td></tr>"
           println "</table>"
         }
-        recordsProcessed += 1
       }
-      if (recordsProcessed < recordsToOutput) {
+      if (recordsProcessed <= recordsToOutput) {
         println srcLine
       }
     }
