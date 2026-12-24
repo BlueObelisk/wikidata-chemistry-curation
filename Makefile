@@ -4,6 +4,8 @@ METAS := references.dat toc.txt indexList.i.md sections.txt
 
 SUBDIRS := sparql
 
+.DELETE_ON_ERROR:
+
 all: ${SUBDIRS} ${METAS} ${TARGETS} index.md
 	@mv ${TARGETS} docs/
 	@cp sparql/*.code.md docs/sparql/
@@ -24,7 +26,7 @@ topics.tsv: ${SOURCES} findTopics.groovy
 	@echo "Extracting the topics"
 	@groovy findTopics.groovy . | sort > topics.tsv
 
-references.qids: findCitations.groovy
+references.qids: findCitations.groovy ${SOURCES}
 	@echo "Finding the citations"
 	@groovy findCitations.groovy . | grep "^Q" | sort | uniq > references.qids
 

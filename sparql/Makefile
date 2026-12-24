@@ -3,6 +3,8 @@ CODEFILES: \
 
 .PRECIOUS: %.java %.groovy
 
+.DELETE_ON_ERROR:
+
 all: allScriptsCompiled
 
 distclean: clean
