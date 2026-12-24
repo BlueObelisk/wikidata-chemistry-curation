@@ -16,9 +16,9 @@ chemistry in Wikidata.
 
 For up-to-date information about properties used for chemicals: <https://www.wikidata.org/wiki/Wikidata:WikiProject_Chemistry/Properties#Up-to-date_list_of_properties_about_chemical>
 
-## Single value
+## Distinct values
 
-Many external identifiers are expected to only be found on a single Wikidata items. This is particularly
+Many external identifiers are expected to only be found on a single Wikidata item. This is particularly
 the case when the external database uses the InChIKey has uniqueness criterion, like Wikidata.
 
 All Wikidata properties have discussion pages that list constraint violations, and most of these
@@ -32,9 +32,9 @@ list to regularly check:
 
 <out limit="10">P592UniqueValue</out>
 
-## Uniqe value
+## Single value
 
-Smilarly, we can use SPARQL to find Wikidata items with more than one ChEMBL identifier:
+Similarly, we can use SPARQL to find Wikidata items with more than one ChEMBL identifier:
 
 <sparql>P592SingleValue</sparql>
 
