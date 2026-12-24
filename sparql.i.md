@@ -28,7 +28,8 @@ This returns values like this:
 
 ## Functional groups without CXSMILES
 
-We can do the same thing for <topic>functional groups</topic>:
+We can do the same thing for <topic>functional groups</topic>. Wikidata models these, together with other
+fragments like alkyl groups and amino acid residues, as *type of chemical group* (Q141501897):
 
 <sparql>functionalGroupsWithoutCXSMILES</sparql>
 
